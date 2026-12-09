@@ -530,3 +530,14 @@ routing
 
 local AI
 - glm 5.2 https://github.com/JustVugg/colibri
+
+
+## particularly intersting papers
+
+lingustic
+
+- https://arxiv.org/pdf/2610.29162
+
+formal proofs
+
+- https://arxiv.org/pdf/2611.41809v1 formalgen
