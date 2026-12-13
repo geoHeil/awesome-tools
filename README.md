@@ -78,6 +78,7 @@ curated list of awesome tools and libraries for specific domains
     - https://middleware.io/
     - https://github.com/fclairamb/solidping
  - monitoring https://checkmk.com/de
+  - monitoring https://github.com/NikKurkov/sitewatcher — self-hosted website availability and domain-health monitoring
  - certificates
     - https://certbot.eff.org and https://letsencrypt.org for free and automated https/ssl certificates
 - hadoop monitoring
