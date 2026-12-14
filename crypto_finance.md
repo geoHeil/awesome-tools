@@ -8,6 +8,7 @@
 ## interesting platforms
 
 - https://ledn.io
+- Solana token checks in the browser, no wallet and no account https://autocatsol.com/
 
 ## anoymous crypto coins
 
