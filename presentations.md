@@ -6,6 +6,8 @@
   - allows to zoom and highlight interactively and also is a laser pointer in video presentations
 - [demopro](http://www.demoproapp.com/)
   - allows to draw on the screen and have a timer
+- [Visual Timer](https://visualtimer.org/)
+  - shows a full-screen countdown for timed talks and workshop exercises in the browser
 - dynamic dataset: https://drawdata.xyz/
 - terminal presentation https://github.com/mfontanini/presenterm/?tab=readme-ov-file
 - https://github.com/BuoyantIO/demosh
