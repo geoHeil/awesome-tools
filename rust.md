@@ -158,6 +158,7 @@
   - https://docs.rs/utoipa/latest/utoipa/
   - https://github.com/paperclip-rs/paperclip
 - https://github.com/hyperium/tonic and https://github.com/actix/actix-web/issues/2853
+- https://giong.run/benchmarks/
 
 ### web utils (built with rust)
 
