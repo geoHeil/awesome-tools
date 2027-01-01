@@ -49,6 +49,14 @@ https://www.youtube.com/watch?v=qvdlLTyUJ5I
 
 ## CI
 
+
+### neo-ci 
+
+- https://zipline.fast
+- https://usejog.com/
+- https://www.blacksmith.sh
+- https://ubicloud.com
+
 ### github actions
 
 local  validation
