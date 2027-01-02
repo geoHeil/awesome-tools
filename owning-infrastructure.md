@@ -110,3 +110,4 @@ containers
 
 - spaced repetition
   - https://borretti.me/article/hashcards-plain-text-spaced-repetition
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop over LAN or Tailscale with direct E2E encryption, 4:2:2 10-bit text clarity, up to 120 Hz scrolling, and zero cloud relay (for headless Mac mini / Mac Studio homelabs).
